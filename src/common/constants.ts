@@ -1,0 +1,11 @@
+export const NO_PRODUCTS_FOUND = "No products found";
+export const PAGE_TITLE = "Buymed Products";
+export const PRESCRIPTION_BADGE = "Rx";
+export const SEARCH_PRODUCTS = "Search products...";
+export const CATEGORY_FILTER = "Category:";
+export const ALL_CATEGORIES = "All Categories";
+export const MAX_QUANTITY = 99;
+export const ADD_TO_CART = "Add to Cart";
+export const UNIT_CURRENCY = "VND";
+export const NO_CART_ITEMS = "Your cart is empty";
+export const ORDER_DETAILS = "Order Details";
